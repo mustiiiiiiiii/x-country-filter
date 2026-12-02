@@ -1,3 +1,12 @@
+# X Country Filter
+
+Hide posts from chosen countries or regions in the **official X (Twitter) Android app**, similar to the X-Posed browser extension, but on your phone.
+
+**Setup guide: [COUNTRY_FILTER.md](COUNTRY_FILTER.md)**
+
+Built on top of [Piko](https://github.com/crimera/piko) (GPLv3). The original Piko README follows below.
+
+---
 <div align="center">
 
 <img src="https://socialify.git.ci/crimera/piko/image?forks=1&language=1&name=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Auto" alt="piko" width="640" height="320" />
